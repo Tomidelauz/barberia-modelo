@@ -33,3 +33,7 @@ npm run dev
 ## Con qué está hecho
 
 React, TypeScript, Vite, Tailwind CSS, Motion y GSAP. Las fotos son de [Unsplash](https://unsplash.com).
+
+---
+
+Hecho por **[Tomás de la Uz](https://tomasdelauz.vercel.app)**. Más proyectos en [mi perfil](https://github.com/Tomidelauz).
